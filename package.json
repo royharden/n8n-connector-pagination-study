@@ -1,0 +1,13 @@
+{
+  "name": "osi-63-n8n-pagination-lab",
+  "private": true,
+  "type": "module",
+  "description": "Offline lab for pinned n8n HTTP pagination and error responses. Not an upstream change.",
+  "scripts": {
+    "test": "node --import tsx --test pagination_lab.mjs"
+  },
+  "dependencies": {
+    "nock": "13.5.6",
+    "tsx": "4.20.6"
+  }
+}
